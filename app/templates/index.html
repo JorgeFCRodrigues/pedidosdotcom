@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+
+<body id="tela-inicial">
+
+    <button id ="btn-visualizar-fundo">Visualizar Fundo</button>
+
+    <div id="starfield-root" aria-hidden="true">
+        <canvas id="starfield-canvas"></canvas>
+        <div id="starfield-overlay"></div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <h1>Pedidos</h1>
+        </div>
+    </header>
+
+    <main>
+        <section class="painel-pedidos">
+            <article class="coluna-status" id="recebidos" aria-label="Pedidos Recebidos">
+                <h2 class="titulo-coluna">Recebidos</h2>
+                <ul class="lista-pedidos">
+                    <div class="card-pedido" draggable="true" data-status="recebidos" id="pedido-123">
+                        <header class="card-header">
+                            <span class="numero-pedido">Pedido #123</span>
+                            <span class="hora-pedido">12:12</span>
+                        </header>
+                        <div class="card-body">
+                            <p class="nome-cliente">Cliente: Jorge Fernando</p>
+                            <ul class="lista-itens">
+                                <li>1x Pizza de Calabresa</li>
+                                <li>1x Refrigerante Coca-Cola</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-pedido" draggable="true" data-status="recebidos" id="pedido-124">
+                        <header class="card-header">
+                            <span class="numero-pedido">Pedido #124</span>
+                            <span class="hora-pedido">12:15</span>
+                        </header>
+                        <div class="card-body">
+                            <p class="nome-cliente">Cliente: Leonardo</p>
+                            <ul class="lista-itens">
+                                <li>1x Pizza de Portuguesa</li>
+                                <li>1x Refrigerante Guaraná</li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </article>
+
+            <article class="coluna-status" id="em-preparo" aria-label="Pedidos em Preparo">
+                <h2 class="titulo-coluna">Em Preparo</h2>
+                <ul class="lista-pedidos">
+                    <div class="card-pedido" draggable="true" data-status="em-preparo" id="pedido-122">
+                        <header class="card-header">
+                            <span class="numero-pedido">Pedido #122</span>
+                            <span class="hora-pedido">12:10</span>
+                        </header>
+                        <div class="card-body">
+                            <p class="nome-cliente">Cliente: Flávia</p>
+                            <ul class="lista-itens">
+                                <li>1x Pizza de Catupiri</li>
+                                <li>1x Refrigerante Guaraná</li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </article>
+
+            <article class="coluna-status" id="prontos" aria-label="Pedidos Prontos para Retirada">
+                <h2 class="titulo-coluna">Pronto para Retirada</h2>
+                <ul class="lista-pedidos">
+                    <div class="card-pedido" draggable="true" data-status="prontos" id="pedido-120">
+                        <header class="card-header">
+                            <span class="numero-pedido">Pedido #120</span>
+                            <span class="hora-pedido">12:00</span>
+                        </header>
+                        <div class="card-body">
+                            <p class="nome-cliente">Cliente: João</p>
+                            <ul class="lista-itens">
+                                <li>1x Pizza de Mussarela</li>
+                                <li>1x Refrigerante Sprite</li>
+                            </ul>
+                        </div>
+                    </div>
+                </ul>
+            </article>
+        </section>
+    </main>
+    
+    <script src="../static/starfield.js"></script>
+    <script src="../static/dragndrop.js"></script>
+    <script src="../static/visualizar_fundo.js"></script>
+</body>
+</html>
